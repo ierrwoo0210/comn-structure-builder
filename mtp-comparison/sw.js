@@ -1,4 +1,4 @@
-const ROOT=new URL('./',self.location.href),VERSION='e1cc5633a2f669bc',CACHE='mtp-comparison-'+VERSION;
+const ROOT=new URL('./',self.location.href),VERSION='830a4bfb01a2cc50',CACHE='mtp-comparison-'+VERSION;
 let manifestPromise;const loading=new Map();
 const manifest=()=>manifestPromise??=(fetch(new URL('assets-manifest.json',ROOT),{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Asset index unavailable');return r.json()}));
 self.addEventListener('install',event=>{event.waitUntil(self.skipWaiting())});
